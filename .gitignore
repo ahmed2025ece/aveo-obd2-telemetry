@@ -1,0 +1,33 @@
+# ---- Secrets ----
+secrets.h
+.env
+google-services.json
+GoogleService-Info.plist
+
+# ---- Arduino / PlatformIO ----
+build/
+.pio/
+*.elf
+*.bin
+*.map
+
+# ---- Flutter / Dart ----
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+**/build/
+**/android/local.properties
+**/android/.gradle/
+**/android/key.properties
+*.jks
+*.keystore
+*.iml
+.idea/
+
+# ---- Misc ----
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
