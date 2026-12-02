@@ -4,7 +4,10 @@ Remote vehicle telemetry for a **2010 Chevrolet Aveo** (K-Line / ISO 14230-4 KWP
 An ESP32 reads sensors from an ELM327 Bluetooth adapter, serves them live to a Flutter app over its own Wi-Fi
 access point, and uploads them to Firebase Realtime Database for history and remote checking.
 
-> 🎥 **Demo video:** _add your YouTube link here_
+🎥 **Live test on the real car**
+
+https://github.com/user-attachments/assets/8966ae8b-87e1-4166-928e-75dcc3d233ad
+
 
 | ELM327 v1.5 (Bluetooth) | ESP32 NodeMCU (ESP-32S) |
 |---|---|
@@ -16,6 +19,7 @@ access point, and uploads them to Firebase Realtime Database for history and rem
 - Link status: whether the ESP32 is Bluetooth-connected to the adapter and whether the ECU is answering
 - Remote check: see when the car was last online from anywhere with internet
 - Resilient firmware: automatic protocol detection (cached in flash), BT reconnect back-off, heap-aware TLS upload
+- Demo mode (simulated data) in the app, for testing the UI without the car
 
 ## Architecture
 
@@ -41,7 +45,7 @@ access point, and uploads them to Firebase Realtime Database for history and rem
 firmware/esp32/aveo_obd2/   ESP32 sketch + secrets.example.h
 app/flutter/                Flutter app (see app/flutter/README.md)
 docs/                       architecture, troubleshooting, security, Firebase setup
-assets/demo/                poster/thumbnail images (host the video on YouTube)
+assets/demo/                (reserved for screenshots / thumbnails)
 ```
 
 ## Hardware
